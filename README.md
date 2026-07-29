@@ -7,7 +7,7 @@
 <div>
   
 
--  Moro em Águas Lindas de Goiás, GO — Brasil
+-  Moro em Brasilia, DF — Brasil
 
 
 
@@ -24,8 +24,8 @@
 
 ### 📊 Estatísticas do GitHub
 <p>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=arthursantosa2020-del&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthursantosa2020-del&layout=compact&langs_count=16&theme=dark"/>
+  <img height="110" src="https://github-readme-stats.vercel.app/api?username=Arthur-Santos&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+  <img height="110" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur-Santos&layout=compact&langs_count=16&theme=dark"/>
 </p>
 
 ---
