@@ -1,34 +1,29 @@
-### Olá! Sou o Arthur
+###   Hi,Meu nome é Arthur Santos!👋
 
-- Estudo engenharia de software na universidade UDF, começei a estudar no inicio do ano de 2026.
+## **Graduando em Engenharia de Software** no Centro Universitário do Distrito Federal (UDF) - Brasília, DF.
 
-- Estou aprendendo a mexer com Python é JavaScript
-
-<div>
-  
-
--  Moro em Brasilia, DF — Brasil
-
-
+Atualmente focado nos fundamentos de desenvolvimento de software, estrutura de dados, lógica de programação e modelagem de sistemas.
 
 ---
 
-###  Tecnologias e Ferramentas que estou aprendendo
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="72" height="72" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="72" height="72" alt="JavaScript"/>
- 
+### 💻 Tecnologias em Aprendizado
+
+<div display="flex">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="64" height="64" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="64" height="64" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="64" height="64" alt="Github" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="64" height="64" alt="Figma" />
 </div>
 
 ---
-
-### 📊 Estatísticas do GitHub
-<p>
-  <img height="110" src="https://github-readme-stats.vercel.app/api?username=Arthur-Santos&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="110" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthur-Santos&layout=compact&langs_count=16&theme=dark"/>
-</p>
-
+ ### O que estou aprendendo no momento
+-  Fundamentos de desenvolvimento de software
+-  Estrutura de dados e algoritmos
+-  Lógica de programação
+-  Modelagem e projeto de sistemas 
 ---
+### 📫 Onde me encontrar
+* **LinkedIn:** [Arthur Santos Martins] https://www.linkedin.com/in/arthur-santos-martins-a7ab33418/
+* **E-mail:** arthursantosa2020@gmail.com
 
 
-<p align="center"> Obrigado por visitar meu perfil! </p>
